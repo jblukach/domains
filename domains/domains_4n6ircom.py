@@ -74,18 +74,6 @@ class Domains4n6irCom(Stack):
             ]
         )
 
-        osintprod = _route53.NsRecord(
-            self, 'osintprod',
-            zone = hostzone,
-            record_name = 'osint.4n6ir.com',
-            values=[
-                'ns-67.awsdns-08.com',
-                'ns-1844.awsdns-38.co.uk',
-                'ns-1400.awsdns-47.org',
-                'ns-930.awsdns-52.net'
-            ]
-        )
-
     ### MAIL RECORDS ###
 
         mx = _route53.MxRecord(
@@ -126,75 +114,6 @@ class Domains4n6irCom(Stack):
             record_name = '_dmarc',
             values = ['v=DMARC1; p=reject; rua=mailto:hello@4n6ir.com; ruf=mailto:hello@4n6ir.com;'],
             ttl = Duration.minutes(300)
-        )
-
-    ### DEV SES RECORDS ###
-
-        devsesone = _route53.CnameRecord(
-            self, 'devsesone',
-            record_name = 'dg4uvxot4lhmf5f4gs7lossuq4fayydi._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'dg4uvxot4lhmf5f4gs7lossuq4fayydi.dkim.amazonses.com'
-        )
-
-        devsestwo = _route53.CnameRecord(
-            self, 'devsestwo',
-            record_name = 'iwkswgbo5r3fjr5rnktzqxgpb3xesbo2._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'iwkswgbo5r3fjr5rnktzqxgpb3xesbo2.dkim.amazonses.com'
-        )
-
-        devsesthree = _route53.CnameRecord(
-            self, 'devsesthree',
-            record_name = '6tg2jnp7kjqrfuoyqqhtsqslc33xw2kp._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = '6tg2jnp7kjqrfuoyqqhtsqslc33xw2kp.dkim.amazonses.com'
-        )
-
-    ### BETA SES RECORDS ###
-
-        betasesone = _route53.CnameRecord(
-            self, 'betasesone',
-            record_name = 'ke5gf6evjcnpsfx3gqh3acypgahhdjc4._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'ke5gf6evjcnpsfx3gqh3acypgahhdjc4.dkim.amazonses.com'
-        )
-
-        betasestwo = _route53.CnameRecord(
-            self, 'betasestwo',
-            record_name = 'vz4otdnzapaicnadtei3qrcbwzmhwmeq._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'vz4otdnzapaicnadtei3qrcbwzmhwmeq.dkim.amazonses.com'
-        )
-
-        betasesthree = _route53.CnameRecord(
-            self, 'betasesthree',
-            record_name = 'wk345qw3pt4iltvjqfj6mratzljxtezo._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'wk345qw3pt4iltvjqfj6mratzljxtezo.dkim.amazonses.com'
-        )
-
-    ### PROD SES RECORDS ###
-
-        prodsesone = _route53.CnameRecord(
-            self, 'prodsesone',
-            record_name = '2rdtx2uh2mxmsvluqlaqqv7x7nhazmwa._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = '2rdtx2uh2mxmsvluqlaqqv7x7nhazmwa.dkim.amazonses.com'
-        )
-
-        prodsestwo = _route53.CnameRecord(
-            self, 'prodsestwo',
-            record_name = 'canqq3yhqre6qwcnmx2y36u5mkcl5sbx._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = 'canqq3yhqre6qwcnmx2y36u5mkcl5sbx.dkim.amazonses.com'
-        )
-
-        prodsesthree = _route53.CnameRecord(
-            self, 'prodsesthree',
-            record_name = '2cwyuhozewy4suy44hmscnurhwwohrbe._domainkey.4n6ir.com',
-            zone = hostzone,
-            domain_name = '2cwyuhozewy4suy44hmscnurhwwohrbe.dkim.amazonses.com'
         )
 
     ### DOMAIN VALIDATION ###
