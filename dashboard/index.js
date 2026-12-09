@@ -321,7 +321,7 @@ footer{position:fixed;bottom:50px;width:270px}
 <main class="content"><h2>Forensic Incident Response</h2>
 <section aria-label="Public resources">
 <div class="tiles"><a class="tile" href="https://blog.4n6ir.com">Blog</a><a class="tile" href="https://github.com/4n6ir">GitHub</a></div></section>
-${content}</main></div><footer><p>&copy; ${new Date(now()).getUTCFullYear()} <a href="https://4n6ir.com">4n6ir.com</a></p></footer>
+${content}</main></div><footer><p>&copy; ${new Date(now()).getUTCFullYear()} 4n6ir.com</p></footer>
 </div></body></html>`;
   }
 
